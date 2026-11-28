@@ -48,4 +48,3 @@ The local commands validate and render a point-in-time export. You can run them 
 
 For a live pilot, map your exact issue tracker, decision register, evidence sources and report destination inside an approved workspace. Use the source map and acceptance checks in the workspace bundle. The sample outputs are generated from the fictional inputs and require no connectors.
 
-Design reference: [Agentic TPM Workspace Starter by maxaihappy](https://github.com/maxaihappy/agentic-tpm-workspace-starter).
