@@ -1,0 +1,33 @@
+{
+  "project_id": "DEMO-DOCS",
+  "project_name": "Developer Portal Migration",
+  "period_start": "2026-11-23",
+  "cutoff": "2026-11-27",
+  "timezone": "America/Los_Angeles",
+  "baseline": "2026-12-04",
+  "forecast": "2026-12-08",
+  "baseline_source": "DEC-101 · approved migration baseline",
+  "forecast_source": "DOC-100 · tracker forecast as of Nov 27",
+  "position": "The pilot is forecast four calendar days later than baseline. Casey needs to verify the redirect manifest before pilot publishing can proceed.",
+  "items": [
+    {"id": "DOC-101", "title": "Validate structured content import", "status": "done", "owner": "Jordan", "due": "2026-11-25", "evidence": "DOC-101 · Nov 25 import validation"},
+    {"id": "DOC-102", "title": "Verify redirect manifest", "status": "blocked", "owner": "Casey", "due": "2026-11-30", "evidence": "DOC-102 · Nov 27 tracker update", "conflict": "Nov 27 chat says the manifest is ready. The tracker records Blocked pending staging verification."},
+    {"id": "DEC-102", "title": "Approve pilot cohort", "status": "decision", "owner": "Morgan", "due": "2026-12-02", "evidence": "DEC-102 · Nov 27 decision register"}
+  ],
+  "coverage": "Fictional tracker export, decision register, and one chat excerpt. Reporting cutoff is end of day Pacific.",
+  "supply": [
+    {"engineer":"A","gross":40,"holiday":8,"pto":0,"overhead":3},
+    {"engineer":"B","gross":40,"holiday":8,"pto":0,"overhead":3},
+    {"engineer":"C","gross":40,"holiday":8,"pto":0,"overhead":3},
+    {"engineer":"D","gross":40,"holiday":8,"pto":0,"overhead":3},
+    {"engineer":"E","gross":40,"holiday":8,"pto":0,"overhead":3},
+    {"engineer":"F","gross":40,"holiday":8,"pto":0,"overhead":3},
+    {"engineer":"G","gross":40,"holiday":8,"pto":0,"overhead":3},
+    {"engineer":"H","gross":40,"holiday":8,"pto":8,"overhead":3}
+  ],
+  "demand": [
+    {"category":"strategic","workstream":"Schema, migration and preview","hours":138},
+    {"category":"KTLO","workstream":"Existing docs releases and support","hours":48},
+    {"category":"OE","workstream":"Pipeline reliability and readiness","hours":26}
+  ]
+}
