@@ -48,3 +48,12 @@ The local commands validate and render a point-in-time export. You can run them 
 
 For a live pilot, map your exact issue tracker, decision register, evidence sources and report destination inside an approved workspace. Use the source map and acceptance checks in the workspace bundle. The sample outputs are generated from the fictional inputs and require no connectors.
 
+
+
+## Product case study
+
+**User and job:** technical program leads coordinating content-platform delivery need to know whether a milestone is credible, reconcile conflicting status and surface capacity gaps.
+
+**MVP trade-off:** a transparent Python CLI and evidence-linked files before live tracker integrations. Validate a point-in-time export, then render weekly and capacity reports; human owners resolve contradictions and authorize actions. Inspect [source](workspace.py), [fixture](demo.json), [weekly report](weekly-report.md) and [capacity report](capacity-report.md). The full agent workflow is distributed in the ZIP; the CLI does not demonstrate live connectors or autonomous execution.
+
+**Proposed pilot measures:** preparation time, unsupported status claims, decisions with evidence and forecast accuracy. Establish a baseline and record results before claiming impact. The sample outputs use fictional inputs.
